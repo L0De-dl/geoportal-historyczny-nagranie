@@ -195,10 +195,6 @@ body {
   margin: 10px 14px;
 }
 
-.leaflet-container,
-.leaflet-grab,
-.leaflet-dragging .leaflet-grab,
-.leaflet-dragging .leaflet-grab .leaflet-interactive,
-.leaflet-dragging .leaflet-marker-draggable {
-    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 64 64'%3E%3Cpath d='M10 4 L10 50 L22 38 L32 58 L42 53 L32 32 L50 32 Z' fill='%23e60000' stroke='%23000000' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E") 6 3, auto !important;
+.leaflet-container {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M5 2 L5 25 L11 19 L16 29 L21 26 L16 16 L25 16 Z' fill='%23ff2020' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") 5 2, auto !important;
 }
